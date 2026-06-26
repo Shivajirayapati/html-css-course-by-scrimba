@@ -1,0 +1,163 @@
+body{
+    text-align: center;
+    background-color: #D9DFC6;
+}
+
+#hero-banner{
+    background-image: url("./images/Untitled\ design\ \(1\).png");
+     background-size: cover;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-position: center center;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    border-bottom: 10px solid #FDC82F;
+}
+html,body{
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+/* 
+Title for hero section 
+*/
+.town{
+    margin-top: 0px;
+    font-family: "Libre Baskerville", serif;
+    color: white;
+    font-size: 70px;
+    border: 5px solid white;
+    padding: 10px 30px;
+     opacity: 90%;
+    text-shadow: 3px 2px 2px black;
+    margin-bottom: 0px;
+}
+.hint{
+    font-family: "Libre Baskerville", serif;
+    font-style: italic;
+    font-size: 20px;
+    color: aliceblue;
+   opacity: 95%;
+}
+
+.title{
+    font-family: "Shadows Into Light", cursive;
+    color: rgb(0, 0, 0);
+   font-style: italic;
+    font-size: 50px;
+    margin-bottom: 0px;
+}
+.card-background1{
+    height: 400px;
+    width: 400px ;
+   background-color: linear-gradient(#9A93BD,#F8D7C4);
+    background-image: url("./images/Udaipur\ Itinerary\ for\ 2\ days.jpg");
+    background-size: cover;
+    border-radius: 5px;
+}
+.card-background2{
+    height: 400px;
+    width: 400px ;
+   background-color: linear-gradient(#9A93BD,#F8D7C4);
+    background-image: url("./images/Hawa\ mahal\ in\ Jaipur\,\ Rajasthan.webp");
+    background-size: cover;
+    border-radius: 5px;
+}
+.card-background3{
+    height: 400px;
+    width: 400px ;
+    background-color: linear-gradient(#9A93BD,#F8D7C4);
+    background-image: url("./images/Jaisalmer\ Fort.jpg");
+    background-size: cover;
+    border-radius: 5px;
+}
+.container-2{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    margin-bottom: 200px; 
+}
+.card-text{
+      font-family: "Shadows Into Light", cursive;
+      font-size: 40px;
+      font-style: italic;
+      color: white;
+      padding-top: 30px;
+      font-weight: lighter;
+}
+.desc{
+    font-family: "Comic Relief", system-ui;
+}
+button{
+    padding: 20px 50px;
+    border: none;
+    border-radius: 30px ;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px ;
+    background-color: #F8B17D;
+}
+/*
+Animations
+*/
+.card-background1:hover{
+    height: 410px;
+    width: 410px ;
+    background-color: aqua;
+    background-image: url("./images/Udaipur\ Itinerary\ for\ 2\ days.jpg");
+    background-size: cover;
+    border-radius: 5px;
+}
+.card-background2:hover{
+    height: 410px;
+    width: 410px ;
+    background-color: aqua;
+    background-image: url("./images/Hawa\ mahal\ in\ Jaipur\,\ Rajasthan.webp");
+    background-size: cover;
+    border-radius: 5px;
+}
+.card-background3:hover{
+    height: 410px;
+    width: 410px ;
+    background-color: aqua;
+    background-image: url("./images/Jaisalmer\ Fort.jpg");
+    background-size: cover;
+    border-radius: 5px; }
+
+a,button{
+  text-decoration: none;
+  color: black;
+}
+a:hover button{
+    background-color: #6E2010;
+    color: aliceblue;
+    cursor: pointer;
+}
+.avatar{
+    height: 300px ;
+    border-radius: 5px;
+}
+.card-guide{
+    width: 550px;
+    display: flex;
+    justify-content: space-around;
+    margin: 0 auto;
+   padding: 10px;
+   font-family: "Comic Relief", system-ui;
+   font-style: italic;
+   background-color: #64e650b0;
+   margin-bottom:100px;
+   border-radius: 5px ;
+   border-bottom: 5px solid #27533A ;
+}
+.text-card{
+    padding-left: 30px ;
+    padding-right: 30px ;
+    color: #352D56;
+}
+.container-2{
+    margin-bottom: 50px;
+}

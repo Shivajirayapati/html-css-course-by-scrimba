@@ -1,0 +1,39 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 550;
+}
+
+.title {
+    font-weight: 550;
+}
+
+.main-img {
+    box-shadow: 0px 2px 5px lightgray;
+}
+.categeory{
+    color: #565959;
+    font-weight: bolder;
+}
+.left-side{
+    margin-left: 40px;
+}
+.right-side{
+   margin-left: 40px;
+   margin-top: 16px;
+}
+.rating{
+    width: 200px;
+}
+#product-page{
+    display: flex;
+}
+a{
+   
+    color: #007185 ;
+}
+#main{
+    width: 1000px;
+    height: 1000px;
+    border: 2px solid rgb(55, 55, 63);
+    border-style: dotted;
+}
